@@ -1,5 +1,5 @@
 import pytest
-from metrics import moving_average
+from metrics import moving_average, weighted_average
 
 
 def test_moving_average_basic():
@@ -13,3 +13,7 @@ def test_moving_average_short_list():
 def test_moving_average_invalid_window():
     with pytest.raises(ValueError):
         moving_average([1.0, 2.0], 0)
+
+
+def test_weighted_average():
+    assert weighted_average([80.0, 90.0, 100.0], [0.2, 0.3, 0.5]) == 99.0

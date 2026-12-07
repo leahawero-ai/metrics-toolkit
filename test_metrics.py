@@ -16,4 +16,4 @@ def test_moving_average_invalid_window():
 
 
 def test_weighted_average():
-    assert weighted_average([80.0, 90.0, 100.0], [0.2, 0.3, 0.5]) == 99.0
+    assert weighted_average([80.0, 90.0, 100.0], [0.2, 0.3, 0.5]) == 93.0
